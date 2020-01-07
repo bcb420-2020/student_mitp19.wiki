@@ -1,9 +1,9 @@
 ## Table of Contents 
-* [My Info]()
+* [My Info](#my-info)
 * Journal Entries
 * Insights
 
-## [1]: My Info
+## My Info
 * **Name:** Mit Patel
 * **Github Handle:** mitp19
 * **Link to course Repo:** https://github.com/bcb420-2020/student_mitp19
