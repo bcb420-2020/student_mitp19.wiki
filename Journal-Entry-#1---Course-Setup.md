@@ -22,5 +22,9 @@
 * Student wiki setup with ToC, my information and journal link. 
 * Docker installed previously
 
+Creating the Docker image was a struggle... follow these steps next time: 
+1. Make sure Dockerfile does not have the .txt extension!
+2. Create directory (i.e. docker-example) that you want the image to be built in
+3. Use command: `docker build -t docker-example`
 
-### Notes and References
+### Notes and References ###
