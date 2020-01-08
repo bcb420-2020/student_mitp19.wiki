@@ -1,12 +1,26 @@
 # Journal Entry 1 - Course Setup 
 
-## Table of contents
-1. [Introduction](#introduction)
-2. [Some paragraph](#paragraph1)
-    1. [Sub paragraph](#subparagraph1)
-3. [Another paragraph](#paragraph2)
+### Table of contents
+1. [Objective](#objective)
+2. [Date and Time](#date-and-time)
+3. [Progress](#progress)
+4. [Notes and References](#notes-and-references)
+
+### Date and Time ###
+* Started: Tuesday, Jan 07, 2020
+* Complete: Tuesday, Jan 07, 2020
+* Time Spent: 1 hour 
+
+### Objectives ###
+1. Setup student wiki page
+2. Add wiki and repo links to the course's Student Wiki Page. 
+2. Start course journal
+3. Download and install docker
+4. Create a new image and container from bcb420 Dockerfile
+
+### Progress ###
+* Student wiki setup with ToC, my information and journal link. 
+* Docker installed previously
 
 
-Initial Setup
-
-=== Progress ===
+### Notes and References
