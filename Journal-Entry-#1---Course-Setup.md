@@ -27,4 +27,9 @@ Creating the Docker image was a struggle... follow these steps next time:
 2. Create directory (i.e. docker-example) that you want the image to be built in
 3. Use command: `docker build -t docker-example`
 
+Creating a Docker container was also a challenge - commands used [1]: \
+`docker container create --name container_test -p 80:80 bioconductor/release_core2:R3.6.0_Bioc3.9`
+\
+General command anatomy: `docker container create --name <container name> -p <port> <image name>`
 ### Notes and References ###
+[1] [Docker docs on creating a container](https://docs.docker.com/engine/reference/commandline/container_create/)
