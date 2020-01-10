@@ -31,5 +31,10 @@ Creating a Docker container was also a challenge - commands used [1]: \
 `docker container create --name container_test -p 80:80 bioconductor/release_core2:R3.6.0_Bioc3.9`
 \
 General command anatomy: `docker container create --name <container name> -p <port> <image name>`
+
+### Todo ###
+1. Figure out how to actually start the container. 
+2. See if there is a way to see the container in a web browser as shown in class. 
+
 ### Notes and References ###
 [1] [Docker docs on creating a container](https://docs.docker.com/engine/reference/commandline/container_create/)
