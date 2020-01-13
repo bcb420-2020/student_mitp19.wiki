@@ -6,7 +6,14 @@
 3. [Progress](#progress)
 4. [Notes and References](#notes-and-references)
 
-### Objective ###
+### Objectives ###
+1. Installing R and R-Studio, and setup to use R
+2. Understand how conoles and scripts work
+3. Know where to find help for R
+4. Learn the basic syntax of R 
+5. Learn what scalars and vectors are in R
+6. Understand and learn how to use data frames ad lists
+7. Familiarize myself with R control structures, functions, plots, coding style 
 
 ### Date and Time ###
 * Started: Monday, Jan 07, 2020
