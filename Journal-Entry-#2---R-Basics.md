@@ -15,6 +15,9 @@
 6. Understand and learn how to use data frames ad lists
 7. Familiarize myself with R control structures, functions, plots, coding style 
 
+### Progress ###
+Section 2 - Installing R and RStudio: this was already previously installed
+Section 3 - Setup R: Completion Time: 30 minutes. 
 ### Date and Time ###
 * Started: Monday, Jan 07, 2020
 * Incomplete
