@@ -28,9 +28,13 @@ Section 4 - Consoles and Scripts:
 - Only reading required in this section, no coding. 
 
 Section 5 - Getting Help for R
+- Estimated Time Required: 15 minutes
+- Actual Time Required: 5 minutes
+
 ### Date and Time ###
 * Started: Monday, Jan 07, 2020
 * Incomplete
 * Time Spent: 0
 
 ### Notes and References ###
+* Double question mark can help find exact package/ library names, ex: `??biom`. `apropos` serves the same function, ex: `apropos("^med"`) - all packages that start with this string. `apropos` is not case sensitive.  
