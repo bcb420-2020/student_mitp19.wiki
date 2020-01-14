@@ -17,7 +17,9 @@
 
 ### Progress ###
 Section 2 - Installing R and RStudio: this was already previously installed
-Section 3 - Setup R: Completion Time: 30 minutes. 
+Section 3 - Setup R: Completion Time: 
+- Estimated Time Required: 20 minutes
+- Actual Time Required: 30 minutes
 ### Date and Time ###
 * Started: Monday, Jan 07, 2020
 * Incomplete
