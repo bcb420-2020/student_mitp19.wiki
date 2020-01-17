@@ -6,6 +6,11 @@
 3. [Progress](#progress)
 4. [Notes and References](#notes-and-references)
 
+### Date and Time ###
+* Started: Monday, Jan 07, 2020
+* Incomplete
+* Time Spent: 0
+
 ### Objectives ###
 1. Installing R and R-Studio, and setup to use R
 2. Understand how conoles and scripts work
@@ -31,10 +36,16 @@ Section 5 - Getting Help for R
 - Estimated Time Required: 15 minutes
 - Actual Time Required: 5 minutes
 
-### Date and Time ###
-* Started: Monday, Jan 07, 2020
-* Incomplete
-* Time Spent: 0
+Section 6 - Basics of R syntax
+- Estimated Time Required: 20 minutes
+- Actual Time Required: 15 minutes
+
+Section 7 - R scalars and vectors 
+- Estimated Time Required: 25 minutes
+- Actual Time Required: 15 minutes
+
+
 
 ### Notes and References ###
 * Double question mark can help find exact package/ library names, ex: `??biom`. `apropos` serves the same function, ex: `apropos("^med"`) - all packages that start with this string. `apropos` is not case sensitive.  
+* c(...) concatenates elements into a vector. 
