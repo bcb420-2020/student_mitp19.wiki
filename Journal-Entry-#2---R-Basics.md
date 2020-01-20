@@ -26,7 +26,6 @@ Section 2 - Installing R and RStudio: this was already previously installed
 Section 3 - Setup R; Completion Time: 
 - Estimated Time Required: 20 minutes
 - Actual Time Required: 30 minutes
-![Screen Shot 2020-01-20 at 1 16 08 PM](https://user-images.githubusercontent.com/8773446/72749188-54f22300-3b87-11ea-9101-f02e1c4628a2.png)
 
 Section 4 - Consoles and Scripts: 
 - Estimated Time Required: 10 minutes
