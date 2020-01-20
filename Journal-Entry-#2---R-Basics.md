@@ -8,8 +8,8 @@
 
 ### Date and Time ###
 * Started: Monday, Jan 07, 2020
-* Incomplete
-* Time Spent: 0
+* Completed: Monday, Jan 20, 2020
+* Time Spent: 120 minutes
 
 ### Objectives ###
 1. Installing R and R-Studio, and setup to use R
@@ -52,9 +52,26 @@ Section 9 - R "Lists"
 - Estimated Time Required: 20 minutes
 - Actual Time Required: 15 minutes
 
-Section 10 - Subsetting and filtering R objects0
-- Estimated Time Required: 20 minutes
-- Actual Time Required: 15 minutes
+Section 10 - Subsetting and filtering R objects
+- Estimated Time Required: 15 minutes
+- Actual Time Required: 10 minutes
+
+Section 11 - Subsetting and filtering R objects
+- Estimated Time Required: 15 minutes
+- Actual Time Required: 10 minutes
+
+Section 12 - R Functions
+- Estimated Time Required: 25 minutes
+- Actual Time Required: 10 minutes
+
+Section 13 - Introductions to R Plots
+- **Skipped most of this section, got the gist of plotting**
+
+Section 14 - R Coding Style 
+- **Did a quick skim of this section, will refer back to this when it comes time to write serious code for assignments**
+
+Section 15 - Introduction to R 
+- **Not much to learn here, more of a setup** 
 
 ### Notes and References ###
 * Double question mark can help find exact package/ library names, ex: `??biom`. `apropos` serves the same function, ex: `apropos("^med"`) - all packages that start with this string. `apropos` is not case sensitive.  
