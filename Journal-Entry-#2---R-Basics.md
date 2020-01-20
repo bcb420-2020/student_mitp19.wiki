@@ -44,8 +44,14 @@ Section 7 - R scalars and vectors
 - Estimated Time Required: 25 minutes
 - Actual Time Required: 15 minutes
 
+Section 8 - R "Data Frames" 
+- Estimated Time Required: 25 minutes
+- Actual Time Required: 45 minutes
 
 
 ### Notes and References ###
 * Double question mark can help find exact package/ library names, ex: `??biom`. `apropos` serves the same function, ex: `apropos("^med"`) - all packages that start with this string. `apropos` is not case sensitive.  
 * c(...) concatenates elements into a vector. 
+* Removing and adding rows to dataframes: 
+  * `dfName[-2, ]` --> removes second row 
+  * `dfName.rbind(row)` --> adds a row
