@@ -48,6 +48,13 @@ Section 8 - R "Data Frames"
 - Estimated Time Required: 25 minutes
 - Actual Time Required: 45 minutes
 
+Section 9 - R "Lists"
+- Estimated Time Required: 20 minutes
+- Actual Time Required: 15 minutes
+
+Section 10 - Subsetting and filtering R objects0
+- Estimated Time Required: 20 minutes
+- Actual Time Required: 15 minutes
 
 ### Notes and References ###
 * Double question mark can help find exact package/ library names, ex: `??biom`. `apropos` serves the same function, ex: `apropos("^med"`) - all packages that start with this string. `apropos` is not case sensitive.  
