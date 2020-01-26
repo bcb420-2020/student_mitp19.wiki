@@ -9,7 +9,7 @@
 ### Date and Time ###
 * Started: Thursday, Jan 23, 2020
 * Completed: **Incomplete**
-* Time Spent: 120 minutes
+* Time Spent: 45 minutes
 
 ### Objectives ###
 1. Choose a dataset 
