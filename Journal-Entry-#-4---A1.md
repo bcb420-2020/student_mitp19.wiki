@@ -1,4 +1,4 @@
-# Journal Entry #3 - Bioinformatics Basics 
+# Journal Entry #4 - A1
 
 ### Table of contents
 1. [Objective](#objective)
