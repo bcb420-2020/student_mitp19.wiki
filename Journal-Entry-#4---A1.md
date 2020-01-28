@@ -13,7 +13,7 @@
 
 ### Objectives ###
 1. Choose a dataset 
-2. Environment Setuo
+2. Environment Setup
 3. Clean data and map to HUGO symbols
 4. Normalize data
 5. Interpret the data
@@ -25,7 +25,7 @@
 
 **Environment Setup**
 - Found a [script](https://www.ncbi.nlm.nih.gov/geo/geo2r/?acc=GSE49800) to load data from the GEO servers
-- #TODO: Need to still properly setup docker...
+- #TODO: Need to still properly setup docker... moving on for now.
 
 ### Notes and References ###
 [1] [Step-by-Step guide on expression data analysis](https://mkempenaar.github.io/gene_expression_analysis/chapter-3.html#loading-data)
