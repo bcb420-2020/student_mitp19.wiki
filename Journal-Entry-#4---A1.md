@@ -22,6 +22,9 @@
 **Finding a Dataset:**
 - Found a [sleep-related dataset](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE49800)
 - Claimed the dataset by adding it to the Student Wiki
+Need to understand and document what all these parts of the downloaded dataset means:
+<img width="611" alt="Screen Shot 2020-01-29 at 10 10 39 AM" src="https://user-images.githubusercontent.com/8773446/73368846-aed9a380-427f-11ea-8a96-3de57fa86b05.png">
+
 
 **Environment Setup**
 - Found a [script](https://www.ncbi.nlm.nih.gov/geo/geo2r/?acc=GSE49800) to load data from the GEO servers
