@@ -24,14 +24,19 @@
 - Claimed the dataset by adding it to the Student Wiki
 - Need to understand and document what all these parts of the downloaded dataset means:
 ![Screen Shot 2020-01-29 at 1 43 51 PM](https://user-images.githubusercontent.com/8773446/73386755-6b8e2d80-429d-11ea-9901-2d2b914cd946.png)
+- Okay so, the dataset I chose originally (first bullet point) does not have raw count data, so found another dataset to use now, [sleep-related again](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE108539)
 
 **Environment Setup**
 - Found a [script](https://www.ncbi.nlm.nih.gov/geo/geo2r/?acc=GSE49800) to load data from the GEO servers
 - #TODO: Need to still properly setup docker... moving on for now.
+- No need to setup up docker, only submitting Rmd file
+- a1-notebook.Rmd was an initial shot at setting up, abandoning this file now, using **a1.Rmd**
 
-**Review of paper related to the dataset**
-- They also gathered polysomnography data of the patients for bo
+
+**Review of paper related to the (new) dataset**
 ### Notes and References ###
-- [1] [Paper related to the dataset](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3954174/)
+
+- [1] [Paper related to the **old** dataset](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3954174/)
 - [2] [Step-by-Step guide on expression data analysis](https://mkempenaar.github.io/gene_expression_analysis/chapter-3.html#loading-data)
 - [3] (R Markdown reference)[https://rmarkdown.rstudio.com/lesson-2.html]
+- [4] [**New** paper related to the **new** data](https://www.ncbi.nlm.nih.gov/pubmed/29658882)
