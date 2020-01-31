@@ -38,5 +38,5 @@
 
 - [1] [Paper related to the **old** dataset](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3954174/)
 - [2] [Step-by-Step guide on expression data analysis](https://mkempenaar.github.io/gene_expression_analysis/chapter-3.html#loading-data)
-- [3] (R Markdown reference)[https://rmarkdown.rstudio.com/lesson-2.html]
+- [3] [R Markdown reference](https://rmarkdown.rstudio.com/lesson-2.html)
 - [4] [**New** paper related to the **new** data](https://www.ncbi.nlm.nih.gov/pubmed/29658882)
