@@ -13,4 +13,6 @@
 - [Journal Entry #2 - R Basics](https://github.com/bcb420-2020/student_mitp19/wiki/Journal-Entry-%232---R-Basics)
 - [Journal Entry #3 - Bioinformatics Basics](https://github.com/bcb420-2020/student_mitp19/wiki/Journal-Entry-%233---Bioinformatics-Basics)
 - [Journal Entry #4 - A1](https://github.com/bcb420-2020/student_mitp19/wiki/Journal-Entry-%234---A1)
+- [Journal Entry #5 - A1](https://github.com/bcb420-2020/student_mitp19/wiki/Journal-Entry-%234---A1)
+
 ## Insights
