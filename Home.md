@@ -14,7 +14,7 @@
 - [Journal Entry #3 - Bioinformatics Basics](https://github.com/bcb420-2020/student_mitp19/wiki/Journal-Entry-%233---Bioinformatics-Basics)
 - [Journal Entry #4 - A1](https://github.com/bcb420-2020/student_mitp19/wiki/Journal-Entry-%234---A1)
 - [Journal Entry #5 - Homework Assignment 1 - Annotation Source Research: Segway](https://github.com/bcb420-2020/student_mitp19/wiki/Journal-Entry-5---Homework-1---Gene-Annotation-Software:-Segway)
-- [Journal Entry #6 - A2](https://github.com/bcb420-2020/student_mitp19/wiki/Journal-Entry-%236---A2)
+- [Journal Entry #6 - A2](https://github.com/bcb420-2020/student_mitp19/wiki/Journal-Entry-%236:-A2)
 - [Journal Entry #7 - Homework Assignment 2 - GSEA](https://github.com/bcb420-2020/student_mitp19/wiki/Journal-Entry-%237--Homework-Assignment-2)
 - [Journal Entry #8 - Readings Notes](https://github.com/bcb420-2020/student_mitp19/wiki/Journal-Entry-%238---Required-Readings-Notes)
 ## Insights
