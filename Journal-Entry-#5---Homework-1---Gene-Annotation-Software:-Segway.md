@@ -1,4 +1,4 @@
-## Journal Entry 5 - Week
+## Journal Entry 5 - Homework for Lecture 7
 **1. What sort of data is it? What sort of information does it offer us?**
    * [Segway](https://segway.hoffmanlab.org/) focusses in on chromatin data. The data provides information on the properties of chromatin along the genome. In Segway, multiple chromatin datasets are aggregated and annotated along a single genome. 
 
