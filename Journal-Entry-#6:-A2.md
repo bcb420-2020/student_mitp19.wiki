@@ -12,10 +12,10 @@
 * Total Time Spent: 45 minutes
 
 ### Objectives and Time Spent ###
-1. Choose a dataset - 0 minutes
-2. Environment Setup - 0 minutes
-3. Clean data - 0 minutes 
-4. Normalize data - 0 minutes
+1. Calculate p-values for each of the genes in your expression set. - 0 minutes
+2. Multiple hypothesis testing - 0 minutes
+3. Show the amount of differentially expressed genes using an MA Plot or a Volcano plot. Highlight genes of interest. - 0 minutes 
+4. Visualize your top hits using a heatmap - 0 minutes
 5. Map to HUGO symbols - 0 minutes
 6. Interpret the data - 0 minutes
 7. Answering the assignment questions - 0 minutes 
@@ -23,7 +23,7 @@
 ### Progress ###
 
 ### Notes and References ###
-- [1] [Paper related to the **new** data](https://www.ncbi.nlm.nih.gov/pubmed/29658882)
+- [1] [Paper related to the data](https://www.ncbi.nlm.nih.gov/pubmed/29658882)
 
 ### Notes from lecture:
 Lecture 6 Notes for A2: 
