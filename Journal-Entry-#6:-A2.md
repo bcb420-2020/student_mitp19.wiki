@@ -21,19 +21,29 @@
 7. Answering the assignment questions - 0 minutes 
 
 ### Progress ###
+**Nesting A1 Notebook**
+* Code for this in R Markdown: > {r nest a1, message=FALSE, warning=FALSE, child='a1.Rmd', include=FALSE, results='hide'}
+* Can't seem to find a way to hide the text portion of A1.
+
+**Heatmap - Unfiltered:**
+* This takes a super super long time to process
+* Update: Discussion board says we do not need to show a heatmap of the non-thresholded data. 
+
+**P-Value Calculation:**
+* This was straight forward.
+* Used an ANOVA instead of the T-test as we have 6 different conditions (i.e. timepoints). 
 
 ### Notes and References ###
 - [1] [Paper related to the data](https://www.ncbi.nlm.nih.gov/pubmed/29658882)
 
-### Notes from lecture:
+**Notes from lecture:**
 Lecture 6 Notes for A2: 
 Make sure to recap A1 at the start of A2. 
 - Can import A1 notebook in A2. 
 - Use corrected P-value (not P-value as shown in slides)
 - Start with strongest signals and go from there (i.e. most common genes in our dataset). 
 - Common thresholds p < 0.05
-\
-\
+
 **TODO:**
 1. Need to run differential analysis on dataset 
 2. Use gene set analysis tools
