@@ -9,16 +9,14 @@
 ### Date and Time ###
 * Started: Thursday, Feb 25, 2020
 * Completed: **Incomplete**
-* Total Time Spent: 45 minutes
+* Total Time Spent: 4.75 hours
 
 ### Objectives and Time Spent ###
-1. Calculate p-values for each of the genes in your expression set. - 0 minutes
-2. Multiple hypothesis testing - 0 minutes
-3. Show the amount of differentially expressed genes using an MA Plot or a Volcano plot. Highlight genes of interest. - 0 minutes 
-4. Visualize your top hits using a heatmap - 0 minutes
-5. Map to HUGO symbols - 0 minutes
-6. Interpret the data - 0 minutes
-7. Answering the assignment questions - 0 minutes 
+1. Calculate p-values for each of the genes in your expression set. - 60 minutes
+2. Multiple hypothesis testing - 45 minutes
+3. Show the amount of differentially expressed genes using an MA Plot or a Volcano plot. Highlight genes of interest. - 30 minutes 
+4. Visualize your top hits using a heatmap - 60 minutes
+5. Gene Set Analysis - 90 minutes
 
 ### Progress ###
 **Nesting A1 Notebook**
@@ -32,6 +30,14 @@
 **P-Value Calculation:**
 * This was straight forward.
 * Used an ANOVA instead of the T-test as we have 6 different conditions (i.e. timepoints). 
+
+**Visualizing top hits with heat map**
+* Did this for Quasi and Limma models. Both models look very similar. 
+
+**Visualizing top hits with heat map**
+* Looks like GProfiler is a good candidate 
+* Using Web UI, seems like we are getting some good results here. 
+* Implemented R GProfiler library into the notebook for streamlined analysis. 
 
 ### Notes and References ###
 - [1] [Paper related to the data](https://www.ncbi.nlm.nih.gov/pubmed/29658882)
@@ -47,6 +53,6 @@ Make sure to recap A1 at the start of A2.
 **TODO:**
 1. Need to run differential analysis on dataset 
 2. Use gene set analysis tools
-- On both Upregulated genes downregulated genes (differences, etc) 
-- Bejanmini-Hochberg = Testing 
-- Geneprofiler thresholders 200 <= 300 
+  - On both Upregulated genes downregulated genes (differences, etc) 
+  - Benjamini-Hochberg = Testing 
+  - Geneprofiler thresholders 200 <= 300 
