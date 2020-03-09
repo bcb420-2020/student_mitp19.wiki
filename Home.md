@@ -17,6 +17,6 @@
 - [Journal Entry #6 - A2](https://github.com/bcb420-2020/student_mitp19/wiki/Journal-Entry-%236:-A2)
 - [Journal Entry #7 - Homework 2 - GSEA](https://github.com/bcb420-2020/student_mitp19/wiki/Journal-Entry-%237--Homework-Assignment-2)
 - [Journal Entry #8 - Readings Notes](https://github.com/bcb420-2020/student_mitp19/wiki/Journal-Entry-%238---Required-Readings-Notes)
-- [Journal Entry #9 - A3](https://github.com/bcb420-2020/student_mitp19/wiki/Journal-Entry-%238---Required-Readings-Notes)
+- [Journal Entry #9 - A3](https://github.com/bcb420-2020/student_mitp19/wiki/Journal-Entry-%239:-A3)
 - [Journal Entry #10 - Homework 3: Cytoscape](https://github.com/bcb420-2020/student_mitp19/wiki/Journal-Entry-%2310:-Homework-Assignment-3:-Cytoscape)
 ## Insights
