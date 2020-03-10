@@ -1,7 +1,7 @@
-# Homework 3 - Cytoscape
+# Homework 3 - GSEA
 ## Date: Monday, March 9, 2020
 
-## Cytoscape
+## GSEA
 
 #### Questions
 1. Explain the reasons for using each of the above parameters.
