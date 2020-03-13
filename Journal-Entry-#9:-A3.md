@@ -17,7 +17,7 @@
 
 ### Progress ###
 **Non-thresholded gene set enrichment analysis**
-* Did this for Quasi and Limma models. Both models look very similar. 
+* Ranked list was created in A2, just needed to extract the needed columns here.  
 
 
 ### Notes and References ###
