@@ -15,11 +15,14 @@
 1. Conduct non-thresholded gene set enrichment analysis using ranked set of genes from A2 - 60 minutes
 2. 
 
+
+
 ### Progress ###
 **Non-thresholded gene set enrichment analysis**
 * Ranked list was created in A2, just needed to extract the needed columns here.  
 
-
+**Using GSEA**
+*Ana
 ### Notes and References ###
 - [1] [Paper related to the data](https://www.ncbi.nlm.nih.gov/pubmed/29658882)
 
