@@ -18,13 +18,17 @@
 
 **Task 4:**
 
-_Citing a procedure in the methods section of a journal article:_
-Method adapted/ used from [1]
-References:
+_Citing a procedure in the methods section of a journal article:_\
+Method adapted/ used from [1]\
+References:\
 [1] Journal Citation in prescribed format (I think I will go with IEEE)
+\
+\
+_Citing code found on StackOverflow:_\
+`Example Code here # Code adapted from user <Username> on Stack Overflow <Link Here>`\
 
-_Citing code found on StackOverflow:_
-`Example Code here # Code adapted from user <Username> on Stack Overflow <Link Here>`
+_Citing content from classmate's journal:_\
+Content Adapted from `<classmate name> journal - <link to journal>`
 
-_Citing content from classmate's journal:_
-Content Adapted from <classmate name> journal - <link to journal>
+### Notes and References
+Work based on [Chapter 5 - Plagiarism and academic integrity by Boris Steipe](https://bcb420-2020.github.io/General_course_prep/plagiarism.html#task-4)
