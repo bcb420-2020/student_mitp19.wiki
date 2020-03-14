@@ -9,9 +9,9 @@
 - Learning to avoid plagiarism and other academic misconduct
 
 ### Date and Time
-* Started: Tuesday, Jan 07, 2020
-* Complete: Tuesday, Jan 07, 2020
-* Time Spent: 1 hour 
+* Started: Tuesday, Mar 14, 2020
+* Complete: Tuesday, Mar 14, 2020
+* Time Spent: 30 minutes 
 
 ### Progress
 * Course enforces a full disclosure policy (i.e. if it's not your own idea, it has a source and all sources must be referenced)
