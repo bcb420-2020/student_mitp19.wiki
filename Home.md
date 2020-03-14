@@ -9,7 +9,7 @@
 * **Link to course Repo:** https://github.com/bcb420-2020/student_mitp19
 
 ## Journal Entries 
-- [Journal Entry #0 - Plagiarism Unit ()
+- [Journal Entry #0 - Plagiarism Unit(https://github.com/bcb420-2020/student_mitp19/wiki/Journal-Entry-%230:-Plagiarism-Unit)
 - [Journal Entry #1 - Course Setup](https://github.com/bcb420-2020/student_mitp19/wiki/Journal-Entry-%231---Course-Setup)
 - [Journal Entry #2 - R Basics](https://github.com/bcb420-2020/student_mitp19/wiki/Journal-Entry-%232---R-Basics)
 - [Journal Entry #3 - Bioinformatics Basics](https://github.com/bcb420-2020/student_mitp19/wiki/Journal-Entry-%233---Bioinformatics-Basics)
