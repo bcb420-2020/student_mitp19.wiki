@@ -17,9 +17,14 @@
 * Course enforces a full disclosure policy (i.e. if it's not your own idea, it has a source and all sources must be referenced)
 
 **Task 4:**
-Citing a procedure in the methods section of a journal article: 
 
-Citing code found on StackOverflow: 
+_Citing a procedure in the methods section of a journal article:_
+Method adapted/ used from [1]
+References:
+[1] Journal Citation in prescribed format (I think I will go with IEEE)
+
+_Citing code found on StackOverflow:_
 `Example Code here # Code adapted from user <Username> on Stack Overflow <Link Here>`
-Citing content from classmate's journal: 
 
+_Citing content from classmate's journal:_
+Content Adapted from <classmate name> journal - <link to journal>
