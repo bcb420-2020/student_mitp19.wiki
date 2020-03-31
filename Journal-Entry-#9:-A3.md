@@ -12,17 +12,26 @@
 * Total Time Spent: 0 hours
 
 ### Objectives and Time Spent ###
-1. Conduct non-thresholded gene set enrichment analysis using ranked set of genes from A2 - 60 minutes
-2. 
-
-
+1. Conduct non-thresholded gene set enrichment analysis using ranked set of genes from A2 - 30 minutes
+2. Create an enrichment map in Cytoscape to visualize GSEA results. 
+3. Perform post-analysis on dark matter
 
 ### Progress ###
 **Non-thresholded gene set enrichment analysis**
 * Ranked list was created in A2, just needed to extract the needed columns here.  
 
 **Using GSEA**
-*Ana
+Parameters:
+* genesets from the baderlab geneset collection from March 1, 2020 containing GO biological process, no IEA and pathways.
+* maximum geneset size of 200
+* minimum geneset size of 15
+* gene set permutation
+
+** Using Cytoscape and EnrichmentMap **
+Enrichment Map Parameters:
+* FDR cutoff: 0.01
+* Dataset: GSEA results - March 13
+
 ### Notes and References ###
 - [1] [Paper related to the data](https://www.ncbi.nlm.nih.gov/pubmed/29658882)
 
