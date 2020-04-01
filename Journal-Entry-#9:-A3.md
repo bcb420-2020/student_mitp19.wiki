@@ -20,18 +20,21 @@
 **Non-thresholded gene set enrichment analysis**
 * Ranked list was created in A2, just needed to extract the needed columns here.  
 
-**Using GSEA**
+**Using GSEA**\
 Parameters:
 * genesets from the baderlab geneset collection from March 1, 2020 containing GO biological process, no IEA and pathways.
 * maximum geneset size of 200
 * minimum geneset size of 15
 * gene set permutation
 
-** Using Cytoscape and EnrichmentMap **
+**Using Cytoscape and EnrichmentMap**\
 Enrichment Map Parameters:
 * FDR cutoff: 0.01
 * Dataset: GSEA results - March 13
 
+**Network Details:**
+* Blue = downregulated 
+* Red = upregulated
 ### Notes and References ###
 - [1] [Paper related to the data](https://www.ncbi.nlm.nih.gov/pubmed/29658882)
 
