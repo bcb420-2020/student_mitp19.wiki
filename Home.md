@@ -16,7 +16,9 @@
 - [Journal Entry #4 - A1](https://github.com/bcb420-2020/student_mitp19/wiki/Journal-Entry-%234---A1)
 - [Journal Entry #5 - Homework 1 - Annotation Source Research: Segway](https://github.com/bcb420-2020/student_mitp19/wiki/Journal-Entry-5---Homework-1---Gene-Annotation-Software:-Segway)
 - [Journal Entry #6 - A2](https://github.com/bcb420-2020/student_mitp19/wiki/Journal-Entry-%236:-A2)
-- [Journal Entry #7 - Homework 2 - GSEA](https://github.com/bcb420-2020/student_mitp19/wiki/Journal-Entry-%237--Homework-Assignment-3)
+- [Journal Entry #7 - Homework 2 - g:profiler](https://github.com/bcb420-2020/student_mitp19/wiki/Journal-Entry-%237--Homework-2)
 - [Journal Entry #8 - Readings Notes](https://github.com/bcb420-2020/student_mitp19/wiki/Journal-Entry-%238---Required-Readings-Notes)
 - [Journal Entry #9 - A3](https://github.com/bcb420-2020/student_mitp19/wiki/Journal-Entry-%239:-A3)
+## Insights
+- [Journal Entry #10 - Homework 3 - GSEA](https://github.com/bcb420-2020/student_mitp19/wiki/Journal-Entry-%2310--Homework-Assignment-3)
 ## Insights
